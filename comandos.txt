@@ -1,0 +1,8 @@
+Instalar dependencias:
+   pip install -r requirements.txt
+
+Verificar el entorno:
+    python check_environment.py
+
+Ejecutar la aplicación:
+   streamlit run app.py
